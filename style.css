@@ -1,0 +1,117 @@
+body {
+    background-color: #f3f4f6;
+    color: #1f2937;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 32px;
+}
+article.job-list {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 24px;
+    padding: 24px;
+}
+.job-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px;
+}
+.job-list ul {
+    list-style: none;
+    padding-inline-start: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(250px, 1fr));
+    gap: 16px;
+}
+@media (max-width: 640px) {
+    .job-list ul {
+        grid-template-columns: 1fr;
+    }
+}
+#search-form {
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.search-row,
+.filter-row {
+    display: flex;
+    gap: 12px;
+}
+
+.search-row {
+    margin-bottom: 16px;
+    align-items: flex-end;
+}
+
+.filter-row {
+    flex-wrap: wrap;
+}
+
+.search-field,
+.filter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.search-field {
+    flex-grow: 1;
+}
+
+#search-form input,
+#search-form select,
+#search-form button {
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+    font: inherit;
+}
+
+#search-form button {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+@media (max-width: 480px) {
+    .search-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-field {
+        flex-basis: 100%;
+    }
+}
+.job-card h3 {
+    margin: 0 0 8px;
+}
+
+.job-card p {
+    margin: 4px 0;
+}
+
+.job-card button {
+    margin-top: 12px;
+    padding: 8px 12px;
+    min-height: 44px;
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #1f2937;
+    font: inherit;
+    cursor: pointer;
+}
+
+.job-card.saved button {
+    border-color: #15803d;
+    background-color: #dcfce7;
+}

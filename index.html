@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevHunter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>DevHunter</h1>
+    <p>Знайди своє перше замовлення у програмуванні</p>
+    <form id="search-form">
+        <div class="search-row">
+            <div class="search-field">
+                <label for="search">Пошук замовлень:</label>
+                <input type="text" id="search" placeholder="Введіть ключові слова...">
+            </div>
+            <button type="submit">Пошук</button>
+        </div>
+        <div class="filter-row">
+            <div class="filter-field">
+                <label for="difficulty">«Складність»</label>
+            <select id="difficulty">
+                <option value="">Усі рівні</option>
+                <option value="Початковий">Початковий</option>
+                <option value="Середній">Середній</option>
+                <option value="Високий">Високий</option>
+            </select>
+            </div>
+            <div class="filter-field">
+                <label for="technology">«Технологія»</label>
+                <select id="technology">
+                <option value="">Усі технології</option>
+            </select>
+            </div>
+        </div>
+    </form>
+    <p class="search-results" id="search-result"></p>
+    <article class="job-list">
+        <h2>Популярні замовлення</h2>
+        <input type="checkbox" id="only-saved">
+        <label for="only-saved">Тільки збережені</label>
+        <ul>
+        </ul>
+    </article>  
+</body>
+</html>
