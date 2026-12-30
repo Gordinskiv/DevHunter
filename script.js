@@ -126,4 +126,12 @@ searchForm.addEventListener("submit", (event) => {
 const onlySavedCheckbox = document.getElementById("only-saved");
 onlySavedCheckbox.addEventListener("change", applyFilters);
 
+const resetButton = document.getElementById("reset-filters");
+
+resetButton.addEventListener("click", () => {
+    searchForm.reset();
+    onlySavedCheckbox.checked = false;
+    applyFilters();
+});
+
 applyFilters();
